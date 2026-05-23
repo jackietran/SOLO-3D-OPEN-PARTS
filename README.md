@@ -1,0 +1,1 @@
+# SOLO-3D-OPEN-PARTS
