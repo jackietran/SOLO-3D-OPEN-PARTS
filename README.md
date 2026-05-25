@@ -11,6 +11,8 @@ Designed in Prague with a focus on simplicity, consistency, and functional brewi
 
 These files are for personal use only. Commercial use, resale, or mass production is not allowed.
 
+<img width="800" height="800" alt="v2 3D" src="https://github.com/user-attachments/assets/bd431f63-d074-4f3a-9aed-e159ae8575ba" />
+
 # **PRINTING PARAMETERS**
 
 
