@@ -1,7 +1,9 @@
 # **SOLO 3D OPEN PARTS**
 
-<img width="400" height="400" alt="PressorV1" src="https://github.com/user-attachments/assets/7e3194f7-3916-44a7-a31c-ba7f364ad25a" />
-<img width="400" height="400" alt="PressorV2" src="https://github.com/user-attachments/assets/118d9822-4239-4836-858b-a6a129fde17e" />
+## ⬇️ [Download STL files (ZIP)](https://github.com/jackietran/SOLO-3D-OPEN-PARTS/releases/latest)
+
+<img width="400" height="400" alt="PressorV1" src="images/pressor-v1.gif" />
+<img width="400" height="400" alt="PressorV2" src="images/pressor-v2.gif" />
 
 #### **ORIGINAL PRINTABLE STL FILES**
 
@@ -45,7 +47,7 @@ Supports: not required
 
 # **ABOUT SOLO**
 
-SOLO is a brewing project focused on: consistency controlled extraction functional brewing design Designed and developed in Prague by [@jackietrananh](https://www.instagram.com/jackietrananh) | [mazelab.coffee.com](https://mazelabcoffee.com)
+SOLO is a brewing project focused on: consistency controlled extraction functional brewing design Designed and developed in Prague by [@jackietrananh](https://www.instagram.com/jackietrananh) | [mazelabcoffee.com](https://mazelabcoffee.com)
 
 > [!NOTE]
 > Follow SOLO: [@solodripper](https://www.instagram.com/solodripper/)
